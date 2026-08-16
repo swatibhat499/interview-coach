@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: interview-coach
+  autoconfigure:
+    exclude: org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
+
+gemini:
+  api:
+    key: YOUR_API_KEY_HERE
